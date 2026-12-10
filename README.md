@@ -8,3 +8,4 @@
 - Eğitim Teknolojileri
 - Bilimsel Hesaplama ve Python
 - Açık Kaynak Topluluğu
+* Şu an odaklandığım proje: Claude for Open Source için 100 PR hedefi 🚀
